@@ -6,4 +6,4 @@
 * Deklaration av variabler (``$variabel``)
 * Utskrivning av variabler etc i filen (``echo``)
 
-Tryck [här](https://docs.google.com/presentation/d/105lNPZ3jnw7qfrc87_HycVR-t-61Liga2iieM5I6tzU/edit#slide=id.p) för att komma till presentationen för Lektion 1
+**Tryck [__här__](https://docs.google.com/presentation/d/105lNPZ3jnw7qfrc87_HycVR-t-61Liga2iieM5I6tzU/edit#slide=id.p) för att komma till presentationen för Lektion 1**
