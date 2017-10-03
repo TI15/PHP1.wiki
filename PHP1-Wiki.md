@@ -1,5 +1,3 @@
-# PHP1 Wiki
-
 ## Vad som finns med i PHP1:
 * Skillnad mellan HTML- och PHP-filer (``.html`` och ``.php``)
 * inkludering av PHP skript i filen (``<?php /*skript*/ ?>``
